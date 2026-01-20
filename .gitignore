@@ -17,4 +17,4 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
-/.opt/homebrew/var/mysql/
+/opt/homebrew/var/mysql/
